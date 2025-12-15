@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi 👋 I'm Keerthana
 
-<!--
-**keerthana-pentam/keerthana-pentam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering  
+💻 Python | Machine Learning | GitHub Beginner  
+📌 Interested in internships and entry-level roles  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Python
+- Machine Learning (Basics)
+- Git & GitHub
+- SQL (Basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- Algorithmic Approach to Improve Picture Quality using GAN
+
+### 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/pentam-keerthana-0a6222344/
+- GitHub: https://github.com/keerthana-pentam
